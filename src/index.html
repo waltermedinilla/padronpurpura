@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Consulta oficial de lugar de votación por DNI">
+  <title>Consulta tu Lugar de Votación - Seguro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Consulta tu Lugar de Votación</h1>
+    <p class="subtitle">Ingresa tu DNI para verificar tu establecimiento electoral</p>
+    
+    <div class="input-group">
+      <label for="dni">Documento Nacional de Identidad (DNI)</label>
+      <input 
+        type="text" 
+        id="dni" 
+        inputmode="numeric"
+        pattern="[0-9]*"
+        placeholder="Ej: 30123456" 
+        maxlength="8"
+        autocomplete="off"
+        aria-describedby="dni-help"
+      >
+      <p id="dni-help" class="help-text">
+        Solo números, sin puntos ni espacios
+      </p>
+    </div>
+    
+    <button id="consultarBtn">Consultar Lugar de Votación</button>
+    
+    <div id="resultado"></div>
+    
+    <div class="footer">
+      <p>🔒 Esta consulta es segura y no almacena tus datos</p>
+      <p>Para información oficial, visita <span class="highlight">padron.gob.ar</span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
